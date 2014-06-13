@@ -8,6 +8,7 @@
 * Neues Event-Routen Attribut 'canceled' beachten [#15](../../issues/15)
 
 ## v0.8.9 Release:
+* "Refresh" anbieten
 * Nutzersuche (beim Verfassen von Nachrichten und ggf. Kontakte)
 * Erhebung von Performanz-Daten
 * Nachrichtenordner
