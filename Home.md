@@ -22,6 +22,6 @@
 
 ***
 
-++ v1.X Release
+## v1.X Release
 * Redesign
 
