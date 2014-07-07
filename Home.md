@@ -20,3 +20,8 @@
 * Forum
 * Blubber
 
+***
+
+++ v1.X Release
+* Redesign
+
