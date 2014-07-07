@@ -24,4 +24,5 @@
 
 ## v1.X Release
 * Redesign
+* Gestaltungsmöglichkeiten für Standorte (Farben, Bilder, etc.)
 
