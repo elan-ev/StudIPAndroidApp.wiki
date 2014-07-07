@@ -2,7 +2,6 @@
 
 ## v0.8.8 Release:
 * Auflistung der Opencast Matterhorn Aufzeichnungen
-* Intents zum Öffnen der App von anderen Apps
 * Auslesen der aktivierten Kursmodule
 * Anpassen der APP-Features anhand der Discovery-Route
 * Neues Event-Routen Attribut 'canceled' beachten [#15](../../issues/15)
