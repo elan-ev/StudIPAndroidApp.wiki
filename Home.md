@@ -21,6 +21,9 @@
 * Forum
 * Blubber
 * Nachrichtenordner
+* Optimierung für 10" Endgeräte
+* _Material-Design_
+
 ***
 
 ## v1.X Release
