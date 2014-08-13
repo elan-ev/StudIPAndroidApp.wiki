@@ -26,7 +26,7 @@
 
 ## v1.X Release
 * Redesign
-** Optimierung für 10" Endgeräte
-** _Material-Design_
-** Gestaltungsmöglichkeiten für Standorte (Farben, Bilder, etc.)
+ * Optimierung für 10" Endgeräte
+ * _Material-Design_
+ * Gestaltungsmöglichkeiten für Standorte (Farben, Bilder, etc.)
 
