@@ -5,9 +5,9 @@
 * ~~Auslesen der aktivierten Kursmodule~~
 
 ## v0.8.9 Release:
-* Anpassen der APP-Features anhand der Discovery-Route
-* Neues Event-Routen Attribut 'canceled' beachten [#15](../../issues/15)
-* "Refresh" anbieten
+* Anpassen der APP-Features anhand der Discovery-Route #27 
+* Neues Event-Routen Attribut 'canceled' beachten [#15](../../issues/15) #15 
+* "Refresh" anbieten #29 
 * Erhebung von Performanz-Daten
 
 ## v0.9.0 Release:
