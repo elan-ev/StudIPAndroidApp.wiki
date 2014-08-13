@@ -10,16 +10,17 @@
 * "Refresh" anbieten
 * Erhebung von Performanz-Daten
 
+## v0.9.0 Release:
+* Activity-Feed
+* Nutzersuche (beim Verfassen von Nachrichten und ggf. Kontakte)
+* WiKi
 
 ***
 
 ## v0.9.X Release
-* Activity-Feed
-* WiKi
 * Forum
 * Blubber
 * Nachrichtenordner
-* Nutzersuche (beim Verfassen von Nachrichten und ggf. Kontakte)
 ***
 
 ## v1.X Release
