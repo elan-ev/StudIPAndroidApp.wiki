@@ -5,21 +5,23 @@
 * ~~Auslesen der aktivierten Kursmodule~~
 
 ## v0.8.9 Release:
-* Anpassen der APP-Features anhand der Discovery-Route #27 
+* ~~ Anpassen der APP-Features anhand der Discovery-Route #27 ~~
+* ~~ Integration of Unizensus-Plugin #35 ~~
 * Neues Event-Routen Attribut 'canceled' beachten [#15](../../issues/15) #15 
 * ~~"Refresh" anbieten #29~~
+* Forum
 
 ## v0.9.0 Release:
 * Activity-Feed
 * Nutzersuche (beim Verfassen von Nachrichten und ggf. Kontakte)
 * WiKi
-* Integration of Unizensus-Plugin #35
+
 * Erhebung von Performanz-Daten
 
 ***
 
 ## v0.9.X Release
-* Forum
+
 * Blubber
 * Nachrichtenordner
 
