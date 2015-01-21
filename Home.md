@@ -8,9 +8,11 @@
 * ~~Anpassen der APP-Features anhand der Discovery-Route #27~~
 * ~~Integration of Unizensus-Plugin #35~~
 * ~~"Refresh" anbieten #29~~
-* Forum
 
 ## v0.9.0 Release:
+* Forum
+
+## v0.9.1 Release:
 * Support new API-Design
 * Move old APIs to legacy service
 * Erhebung von Performanz-Daten
