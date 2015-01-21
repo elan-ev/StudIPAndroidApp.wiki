@@ -15,8 +15,8 @@
 ## v0.9.1 Release:
 * Support new API-Design
 * Move old APIs to legacy service
-* Erhebung von Performanz-Daten
-* Optimierung für 10" Endgeräte
+* Erhebung von Performanz-Daten #63
+* Optimierung für 10" Endgeräte #62
 
 ## v0.9.X Release
 * Activity-Feed
