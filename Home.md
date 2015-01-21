@@ -7,21 +7,20 @@
 ## v0.8.9 Release:
 * ~~Anpassen der APP-Features anhand der Discovery-Route #27~~
 * ~~Integration of Unizensus-Plugin #35~~
-* Neues Event-Routen Attribut 'canceled' beachten [#15](../../issues/15) 
 * ~~"Refresh" anbieten #29~~
 * Forum
 
 ## v0.9.0 Release:
+* Support new API-Design
+* Move old APIs to legacy service
+* Erhebung von Performanz-Daten
+* Optimierung für 10" Endgeräte
+
+## v0.9.X Release
 * Activity-Feed
 * Nutzersuche (beim Verfassen von Nachrichten und ggf. Kontakte)
 * WiKi
-
-* Erhebung von Performanz-Daten
-
-***
-
-## v0.9.X Release
-
+* Neues Event-Routen Attribut 'canceled' beachten [#15](../../issues/15) 
 * Blubber
 * Nachrichtenordner
 
@@ -29,7 +28,5 @@
 
 ## v1.X Release
 * Redesign
- * Optimierung für 10" Endgeräte
- * _Material-Design_
- * Gestaltungsmöglichkeiten für Standorte (Farben, Bilder, etc.)
-
+* _Material-Design_
+* Gestaltungsmöglichkeiten für Standorte (Farben, Bilder, etc.)
